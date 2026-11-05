@@ -2,6 +2,7 @@
     color-scheme: light dark;
     --colour-base-light: #EFD6AC;
     --colour-base-dark: #04151F;
+    --size-base-text: 16px;
 }
 
 @font-face {
@@ -21,4 +22,5 @@ body {
     background: light-dark(var(--colour-base-light), var(--colour-base-dark));
     color: light-dark(var(--colour-base-dark), var(--colour-base-light));
     font-family: "Chivo Mono";
+    font-size: var(--size-base-text);
 }
