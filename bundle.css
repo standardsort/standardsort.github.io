@@ -1,0 +1,10 @@
+:root {
+    color-scheme: light dark;
+    --colour-base-light: #EFD6AC;
+    --colour-base-dark: #04151F;
+}
+
+body {
+    background: light-dark(var(--colour-base-light), var(--colour-base-dark));
+    color: light-dark(var(--colour-base-dark), var(--colour-base-light));
+}
