@@ -25,6 +25,7 @@ function compileCss(_fileContent, filePath) {
 }
 
 export default function(eleventyConfig) {
+    eleventyConfig.addPassthroughCopy("fonts")
     eleventyConfig.addTemplateFormats("css")
     eleventyConfig.addExtension("css", { outputFileExtension: "css", compile: compileCss })
     eleventyConfig.addShortcode("currentYear", () => Temporal.Now.plainDateISO().year)
