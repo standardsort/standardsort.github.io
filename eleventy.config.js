@@ -32,7 +32,15 @@ function markdownLibrary() {
         linkify: true,
         typographer: true,
     }
-    return markdownIt(options).use(markdownItFootnote)
+    const md = markdownIt(options).use(markdownItFootnote)
+
+    md.renderer.rules.footnote_block_open = () => (
+        '<section class="footnotes">\n' +
+        '<h4>Footnotes</h4>\n' +
+        '<ol class="footnotes-list">\n'
+    )
+
+    return md
 }
 
 export default function(eleventyConfig) {
