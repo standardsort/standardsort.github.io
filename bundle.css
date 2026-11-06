@@ -24,6 +24,7 @@ body {
     background: light-dark(var(--colour-base-light), var(--colour-base-dark));
     color: light-dark(var(--colour-base-dark), var(--colour-base-light));
     font-family: "Chivo Mono";
+    font-variant-ligatures: no-common-ligatures;
     font-size: var(--size-base-text);
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
