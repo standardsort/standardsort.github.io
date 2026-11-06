@@ -40,6 +40,11 @@ function markdownLibrary() {
         '<ol class="footnotes-list">\n'
     )
 
+    const originalFootnoteCaption = md.renderer.rules.footnote_caption
+    md.renderer.rules.footnote_caption = (...args) => (
+        originalFootnoteCaption(...args).slice(1, -1)
+    )
+
     return md
 }
 
