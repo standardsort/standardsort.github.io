@@ -1,6 +1,7 @@
 import path from "node:path"
 import browserslist from "browserslist"
 import { browserslistToTargets, bundle } from "lightningcss"
+import markdownIt from "markdown-it"
 
 const browsersTargets = browserslistToTargets(
     browserslist("baseline 2020, >= 0.01%, not dead")
@@ -24,7 +25,17 @@ function compileCss(_fileContent, filePath) {
     }
 }
 
+function markdownLibrary() {
+    const options = {
+        html: true,
+        linkify: true,
+        typographer: true,
+    }
+    return markdownIt(options)
+}
+
 export default function(eleventyConfig) {
+    eleventyConfig.setLibrary("md", markdownLibrary())
     eleventyConfig.addPassthroughCopy("fonts")
     eleventyConfig.addTemplateFormats("css")
     eleventyConfig.addExtension("css", { outputFileExtension: "css", compile: compileCss })
