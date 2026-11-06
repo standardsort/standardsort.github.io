@@ -2,6 +2,7 @@ import path from "node:path"
 import browserslist from "browserslist"
 import { browserslistToTargets, bundle } from "lightningcss"
 import markdownIt from "markdown-it"
+import markdownItFootnote from "markdown-it-footnote"
 
 const browsersTargets = browserslistToTargets(
     browserslist("baseline 2020, >= 0.01%, not dead")
@@ -31,7 +32,7 @@ function markdownLibrary() {
         linkify: true,
         typographer: true,
     }
-    return markdownIt(options)
+    return markdownIt(options).use(markdownItFootnote)
 }
 
 export default function(eleventyConfig) {
