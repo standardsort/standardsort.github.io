@@ -105,3 +105,16 @@ pre[class*="language-"] {
     }
 }
 
+table {
+    font-size: 0.9rem;
+
+    & th, td {
+        padding: 0.5rem;
+        background: light-dark(var(--colour-accent-light), var(--colour-accent-dark));
+        border-radius: 3px;
+    }
+
+    & th {
+        font-style: italic;
+    }
+}
