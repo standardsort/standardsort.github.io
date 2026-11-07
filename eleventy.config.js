@@ -1,4 +1,5 @@
 import path from "node:path"
+import syntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight"
 import browserslist from "browserslist"
 import { browserslistToTargets, bundle } from "lightningcss"
 import markdownIt from "markdown-it"
@@ -49,6 +50,7 @@ function markdownLibrary() {
 }
 
 export default function(eleventyConfig) {
+    eleventyConfig.addPlugin(syntaxHighlight);
     eleventyConfig.setLibrary("md", markdownLibrary())
     eleventyConfig.addPassthroughCopy("fonts")
     eleventyConfig.addTemplateFormats("css")
