@@ -43,6 +43,13 @@ body {
 
 header {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    @media (--not-phone) {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+    }
 
     & .logotype {
         color: var(--colour-accent);
@@ -61,14 +68,23 @@ header {
 
 
     & nav {
-        margin-left: auto;
+        flex: 1 0 100%;
+
+        @media (--not-phone) {
+            flex: 1 1 0;
+        }
     }
 
     & nav ul {
         display: flex;
+        justify-content: center;
         margin: 0;
         padding: 0;
         list-style: none;
+
+        @media (--not-phone) {
+            justify-content: flex-end;
+        }
     }
 
     & nav li {
