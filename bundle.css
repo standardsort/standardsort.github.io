@@ -64,9 +64,6 @@ header {
 
     & nav {
         width: 100%;
-
-        @media (--not-phone) {
-        }
     }
 
     & nav ul {
@@ -75,6 +72,7 @@ header {
         margin: 0;
         padding: 0;
         list-style: none;
+        font-weight: 700;
 
         @media (--not-phone) {
             width: 55%;
@@ -139,7 +137,7 @@ pre[class*="language-"] {
     font-size: 0.9rem;
 
     & .keyword {
-        font-weight: bold;
+        font-weight: 700;
     }
 
     & .number, .string {
