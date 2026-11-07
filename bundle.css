@@ -50,6 +50,7 @@ blockquote {
     padding: 1rem;
     background: light-dark(var(--colour-accent-light), var(--colour-accent-dark));
     font-style: italic;
+    font-size: 0.9rem;
     border-radius: 3px;
 
     & > p:first-child {
@@ -73,3 +74,20 @@ blockquote {
         }
     }
 }
+
+pre[class*="language-"] {
+    padding: 1rem;
+    border-radius: 3px;
+    background: light-dark(var(--colour-accent-light), var(--colour-accent-dark));
+    overflow-x: scroll;
+    font-size: 0.9rem;
+
+    & .keyword {
+        font-weight: bold;
+    }
+
+    & .number, .string {
+        font-style: italic;
+    }
+}
+
