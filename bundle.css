@@ -54,6 +54,11 @@ a {
     text-underline-offset: 2px;
 }
 
+.footnote-item:target {
+    background: light-dark(var(--colour-accent-light), var(--colour-accent-dark));
+    border-radius: 3px;
+}
+
 blockquote {
     margin: 0;
     padding: 1rem;
