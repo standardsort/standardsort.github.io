@@ -4,6 +4,7 @@
     --colour-base-dark: #04151F;
     --colour-accent-light: #E3CBA3; /* 5% darken */
     --colour-accent-dark: #11212A;  /* 5% lighten */
+    --colour-accent: #C44900;
     --size-base-text: 16px;
 }
 
@@ -43,6 +44,14 @@ body {
 h1, h2, h3, h4, h5, h6 {
     font-style: italic;
     font-weight: 500;
+}
+
+a {
+    font-style: italic;
+    color: currentColor;
+    text-decoration: underline solid var(--colour-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
 }
 
 blockquote {
