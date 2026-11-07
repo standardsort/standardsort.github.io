@@ -2,6 +2,8 @@
     color-scheme: light dark;
     --colour-base-light: #EFD6AC;
     --colour-base-dark: #04151F;
+    --colour-accent-light: #E3CBA3; /* 5% darken */
+    --colour-accent-dark: #11212A;  /* 5% lighten */
     --size-base-text: 16px;
 }
 
@@ -41,4 +43,33 @@ body {
 h1, h2, h3, h4, h5, h6 {
     font-style: italic;
     font-weight: 500;
+}
+
+blockquote {
+    margin: 0;
+    padding: 1rem;
+    background: light-dark(var(--colour-accent-light), var(--colour-accent-dark));
+    font-style: italic;
+    border-radius: 3px;
+
+    & > p:first-child {
+        margin-top: 0;
+
+        &:before {
+            content: '“'; 
+        }
+    }
+
+    & > p:nth-last-child(2):after {
+        content: '”';
+    }
+
+    & > p:last-child {
+        margin-bottom: 0;
+        text-align: right;
+
+        &:before {
+            content: '— ';
+        }
+    }
 }
