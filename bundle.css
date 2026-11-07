@@ -63,30 +63,22 @@ header {
 
 
     & nav {
-        flex: 1 0 100%;
+        width: 100%;
 
         @media (--not-phone) {
-            flex: 1 1 0;
         }
     }
 
     & nav ul {
         display: flex;
-        justify-content: center;
+        justify-content: space-around;
         margin: 0;
         padding: 0;
         list-style: none;
 
         @media (--not-phone) {
-            justify-content: flex-end;
-        }
-    }
-
-    & nav li {
-        margin-right: 1rem;
-
-        &:last-child {
-            margin-right: 0;
+            width: 55%;
+            margin-left: auto;
         }
     }
 }
