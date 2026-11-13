@@ -52,16 +52,6 @@ header {
         align-items: center;
     }
 
-    & .logotype {
-        padding: 1rem 0 1.7rem 0;
-        color: var(--colour-accent);
-        font-size: 3rem;
-        font-weight: 500;
-        line-height: 0;
-        user-select: none;
-    }
-
-
     & nav {
         width: 100%;
     }
@@ -77,6 +67,47 @@ header {
         @media (--not-phone) {
             width: 55%;
             margin-left: auto;
+        }
+    }
+}
+
+.logotype {
+    padding: 1rem 0 1.7rem 0;
+    color: var(--colour-accent);
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 0;
+    user-select: none;
+
+    @media (--not-phone) {
+        padding-bottom: 1rem;
+    }
+
+    &.rule {
+        font-size: 2rem;
+        text-align: center;
+        padding-bottom: 1rem;
+
+        &:before, &:after {
+            content: "";
+            margin-bottom: 0.17em;
+            display: inline-block;
+            width: 42vw;
+            height: 2px;
+            background: var(--colour-accent);
+            border-radius: 3px;
+
+            @media (--not-phone) {
+                width: 38rch;
+            }
+        }
+
+        &:before {
+            margin-right: 0.1em;
+        }
+
+        &:after {
+            margin-left: 0.1em;
         }
     }
 }
@@ -157,4 +188,9 @@ table {
     & th {
         font-style: italic;
     }
+}
+
+article footer {
+    margin-top: 2rem;
+    text-align: right;
 }

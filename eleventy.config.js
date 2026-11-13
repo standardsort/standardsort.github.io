@@ -56,4 +56,6 @@ export default function(eleventyConfig) {
     eleventyConfig.addTemplateFormats("css")
     eleventyConfig.addExtension("css", { outputFileExtension: "css", compile: compileCss })
     eleventyConfig.addShortcode("currentYear", () => Temporal.Now.plainDateISO().year)
+    eleventyConfig.addFilter("isoDate",
+        date => date.toTemporalInstant().toLocaleString("en-CA", { year: "numeric", month: "numeric", day: "numeric" }))
 }
