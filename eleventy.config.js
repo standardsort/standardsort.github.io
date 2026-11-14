@@ -64,7 +64,7 @@ export default function(eleventyConfig) {
         metadata: {
             language: "en",
             title: siteData.title,
-            // TODO: Add description property here and as meta tag.
+            subtitle: siteData.description,
             base: siteData.baseUrl,
             author: siteData.author,
         },
