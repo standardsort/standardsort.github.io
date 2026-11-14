@@ -5,6 +5,7 @@
     --colour-accent-light: #E3CBA3; /* 5% darken */
     --colour-accent-dark: #11212A;  /* 5% lighten */
     --colour-accent: #C44900;
+    --colour-accent-alternate: #432534;
     --size-base-text: 16px;
 }
 
@@ -35,6 +36,11 @@ body {
     text-wrap: pretty;
     width: 92vw;
     margin: 0 auto;
+
+    ::selection {
+        background: var(--colour-accent-alternate);
+        color: var(--colour-base-light);
+    }
 
     @media (--not-phone) {
         width: 80rch;
