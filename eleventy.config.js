@@ -56,6 +56,10 @@ export default function(eleventyConfig) {
     eleventyConfig.addTemplateFormats("css")
     eleventyConfig.addExtension("css", { outputFileExtension: "css", compile: compileCss })
     eleventyConfig.addShortcode("currentYear", () => Temporal.Now.plainDateISO().year)
+    eleventyConfig.addShortcode("yearsWorking", () => {
+        const start = Temporal.PlainDate.from("2012-09-01")
+        return Temporal.Now.plainDateISO().since(start, { largestUnit: "years" }).years
+    })
     eleventyConfig.addFilter("isoDate",
         date => date.toTemporalInstant().toLocaleString("en-CA", { year: "numeric", month: "numeric", day: "numeric" }))
     eleventyConfig.addFilter("debugKeys", Object.keys)

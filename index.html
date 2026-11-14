@@ -1,0 +1,24 @@
+---
+layout: article
+title: Stephan Tarulli
+classes: home-page
+---
+<p>
+    Hello there. <!-- General Kenobi... -->
+</p> 
+<p>
+    I've spent {% yearsWorking %} years as a software engineer working on large
+    high availability distributed systems across the logistics, gaming, social
+    change, and health care industries.
+</p>
+<p>
+    I spent a lot of time building ad tech systems (sorry 🫩), but now try to
+    focus my work on improving people's lives.
+</p>
+
+<h2>Latest Posts</h2>
+Here's some of my recent writing for you to browse. You can always find every
+piece on the <a href="/blog">Blog</a> page.
+
+{%- assign posts = collections.posts | reverse | slice: 0, 5 %}
+{%- render "post-list.html", posts: posts %}

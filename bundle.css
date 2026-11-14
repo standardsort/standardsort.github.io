@@ -206,7 +206,7 @@ article footer {
     margin-top: 1rem;
 }
 
-.blog-posts {
+.blog-posts, .home-page {
     ol.post-list {
         padding: 0;
         list-style: none;
