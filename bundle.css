@@ -39,6 +39,11 @@ body {
     @media (--not-phone) {
         width: 80rch;
     }
+
+    > footer {
+        display: flex;
+        flex-wrap: wrap;
+    }
 }
 
 header {
