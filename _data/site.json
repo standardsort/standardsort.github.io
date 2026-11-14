@@ -1,3 +1,8 @@
 {
-    "title": "Standard Sort"
+    "title": "Standard Sort",
+    "baseUrl": "https://standardsort.com",
+    "author": {
+        "name": "Stephan Tarulli",
+        "email": "hey@standardsort.com"
+    }
 }

@@ -1,4 +1,6 @@
 import path from "node:path"
+import siteData from "./_data/site.json" with { type: "json" }
+import { feedPlugin } from "@11ty/eleventy-plugin-rss"
 import syntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight"
 import browserslist from "browserslist"
 import { browserslistToTargets, bundle } from "lightningcss"
@@ -51,6 +53,23 @@ function markdownLibrary() {
 
 export default function(eleventyConfig) {
     eleventyConfig.addPlugin(syntaxHighlight);
+    eleventyConfig.addPlugin(feedPlugin, {
+        type: "atom",
+        outputPath: "/feed.xml",
+        collection: {
+            name: "posts",
+            limit: 0,
+            sort: "descending",
+        },
+        metadata: {
+            language: "en",
+            title: siteData.title,
+            // TODO: Add description property here and as meta tag.
+            base: siteData.baseUrl,
+            author: siteData.author,
+        },
+    })
+
     eleventyConfig.setLibrary("md", markdownLibrary())
     eleventyConfig.addPassthroughCopy("fonts")
     eleventyConfig.addTemplateFormats("css")
