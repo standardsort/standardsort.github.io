@@ -4,12 +4,5 @@ title: Blog Posts
 classes: blog-posts
 override:tags: []
 ---
-<ol>
 {%- assign posts = collections.posts | reverse %}
-{%- for post in posts %}
-    <li>
-        {{ post.date | isoDate }}.
-        <a href="{{ post.url }}">{{ post.data.title }}</a>
-    </li>
-{%- endfor %}
-</ol>
+{% render "post-list.html", posts: posts %}

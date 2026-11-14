@@ -207,14 +207,14 @@ article footer {
 }
 
 .blog-posts {
-    ol {
+    ol.post-list {
         padding: 0;
         list-style: none;
-    }
 
-    li {
-        margin-bottom: 1rem;
-        padding-left: 12ch;
-        text-indent: -12ch;
+        li {
+            margin-bottom: 1rem;
+            padding-left: 12ch;
+            text-indent: -12ch;
+        }
     }
 }
