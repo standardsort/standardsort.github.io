@@ -197,3 +197,16 @@ table {
 article footer {
     margin-top: 1rem;
 }
+
+.blog-posts {
+    ol {
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        margin-bottom: 1rem;
+        padding-left: 12ch;
+        text-indent: -12ch;
+    }
+}

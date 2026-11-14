@@ -1,27 +1,24 @@
 ---
-layout: base
+layout: article
 ---
-<article>
-    <h1>{{ title }}</h1>
-    {{ content }}
-    <footer>
-        <dl>
-            <dt>post date</dt>
-            <dd>
-                <time datetime="{{ page.date | isoDate }}">{{ page.date | isoDate }}</time>
-            </dd>
+{{ content }}
+<footer>
+    <dl>
+        <dt>post date</dt>
+        <dd>
+            <time datetime="{{ page.date | isoDate }}">{{ page.date | isoDate }}</time>
+        </dd>
 
-            {%- assign nextPost = collections.posts | getNextCollectionItem: page %}
-            {%- if nextPost %}
-            <dt>next post</dt>
-            <dd><a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a></dd>
-            {%- endif %}
+        {%- assign nextPost = collections.posts | getNextCollectionItem: page %}
+        {%- if nextPost %}
+        <dt>next post</dt>
+        <dd><a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a></dd>
+        {%- endif %}
 
-            {%- assign previousPost = collections.posts | getPreviousCollectionItem: page %}
-            {%- if previousPost %}
-            <dt>previous post</dt>
-            <dd><a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a></dd>
-            {%- endif %}
-        </dl>
-    </footer>
-</article>
+        {%- assign previousPost = collections.posts | getPreviousCollectionItem: page %}
+        {%- if previousPost %}
+        <dt>previous post</dt>
+        <dd><a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a></dd>
+        {%- endif %}
+    </dl>
+</footer>
