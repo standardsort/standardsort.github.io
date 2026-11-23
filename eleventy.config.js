@@ -71,6 +71,10 @@ export default function(eleventyConfig) {
     })
 
     eleventyConfig.setLibrary("md", markdownLibrary())
+
+    if (process.env.ELEVENTY_RUN_MODE == "build") {
+        eleventyConfig.setOutputDirectory("_dist")
+    }
     
     eleventyConfig.addPassthroughCopy("fonts")
     eleventyConfig.addTemplateFormats("css")
@@ -89,6 +93,11 @@ export default function(eleventyConfig) {
 
     eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {
         if (data.draft && process.env.ELEVENTY_RUN_MODE == "build") {
+            return false
+        }
+    })
+    eleventyConfig.addPreprocessor("dist", "*", (data, content) => {
+        if (data.page.inputPath.includes("/_dist/")) {
             return false
         }
     })

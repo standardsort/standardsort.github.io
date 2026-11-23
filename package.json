@@ -17,6 +17,7 @@
     "rimraf": "^6.1.4"
   },
   "scripts": {
+    "build": "rimraf _dist && eleventy",
     "serve": "rimraf _site && eleventy --serve --incremental"
   }
 }
