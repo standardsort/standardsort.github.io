@@ -22,6 +22,12 @@
     src: url("/fonts/chivo_mono_italic.woff2") format("woff2");
 }
 
+@font-face {
+    font-family: "STIX Two Math";
+    font-display: swap;
+    src: url("/fonts/stix_two_math.woff2") format("woff2");
+}
+
 @custom-media --not-phone (min-width: 768px);
 
 body {
@@ -93,6 +99,7 @@ header {
 .logotype {
     padding: 1rem 0;
     color: var(--colour-accent);
+    font-family: "STIX Two Math";
     font-size: 3rem;
     font-weight: 500;
     line-height: 0;
