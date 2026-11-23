@@ -3,6 +3,8 @@ layout: article
 title: Blog Posts
 classes: blog-posts
 override:tags: []
+eleventyImport:
+    collections: ["posts"]
 ---
 {%- assign posts = collections.posts | reverse %}
 {% render "post-list.html", posts: posts %}
