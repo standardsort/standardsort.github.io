@@ -110,29 +110,20 @@ header {
     }
 
     &.rule {
+        display: flex;
+        width: 100%;
+        margin-bottom: 0.5rem;
         font-size: 2rem;
-        text-align: center;
 
-        &:before, &:after {
-            content: "";
-            margin-bottom: 0.17em;
-            display: inline-block;
-            width: 42vw;
+        :not(.line) {
+            margin: 0 0.2rem;
+        }
+
+        .line {
             height: 2px;
+            width: 100%;
             background: var(--colour-accent);
             border-radius: 3px;
-
-            @media (--not-phone) {
-                width: 38rch;
-            }
-        }
-
-        &:before {
-            margin-right: 0.1em;
-        }
-
-        &:after {
-            margin-left: 0.1em;
         }
     }
 }
