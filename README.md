@@ -1,4 +1,6 @@
-# standardsort.com
+# https://standardsort.com
+
+This project contains all the source and written work for my website.
 
 ## Operations
 
