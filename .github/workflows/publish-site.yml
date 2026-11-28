@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "src/**/*"
+      - "eleventy.config.js"
+      - "package-lock.json"
 jobs:
   build:
     runs-on: ubuntu-26.04
