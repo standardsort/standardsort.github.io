@@ -1,5 +1,5 @@
 import path from "node:path"
-import siteData from "./_data/site.json" with { type: "json" }
+import siteData from "./src/_data/site.json" with { type: "json" }
 import { feedPlugin } from "@11ty/eleventy-plugin-rss"
 import syntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight"
 import browserslist from "browserslist"
@@ -72,6 +72,7 @@ export default function(eleventyConfig) {
 
     eleventyConfig.setLibrary("md", markdownLibrary())
 
+    eleventyConfig.setInputDirectory("src")
     if (process.env.ELEVENTY_RUN_MODE == "build") {
         eleventyConfig.setOutputDirectory("_dist")
     }
