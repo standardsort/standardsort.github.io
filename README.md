@@ -2,6 +2,27 @@
 
 This project contains all the source and written work for my website.
 
+## Setting Up
+
+For tooling used to prepare assets for the website:
+
+```
+brew install node@26 python fonttools brotli
+```
+
+Install all dependencies:
+
+```
+npm install
+```
+
+Optionally, if there are puppeteer problems with glyphhanger:
+
+```
+npx puppeteer browsers clear
+npx puppeteer browsers install chrome
+```
+
 ## Operations
 
 ### `npm run serve`

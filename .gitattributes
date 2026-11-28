@@ -1,0 +1,2 @@
+src/fonts/atkinson_hyperlegible_mono.woff2 filter=lfs diff=lfs merge=lfs -text
+src/fonts/stix_two_math.woff2 filter=lfs diff=lfs merge=lfs -text

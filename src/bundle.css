@@ -26,6 +26,7 @@
     font-family: "STIX Two Math";
     font-display: swap;
     src: url("/fonts/stix_two_math.woff2") format("woff2");
+    unicode-range: U+2A55;
 }
 
 @custom-media --not-phone (min-width: 768px);
