@@ -77,7 +77,7 @@ export default function(eleventyConfig) {
         eleventyConfig.setOutputDirectory("_dist")
     }
     
-    eleventyConfig.addPassthroughCopy("fonts")
+    eleventyConfig.addPassthroughCopy("src/fonts")
     eleventyConfig.addTemplateFormats("css")
     
     eleventyConfig.addExtension("css", { outputFileExtension: "css", compile: compileCss })
