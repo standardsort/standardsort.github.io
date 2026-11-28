@@ -18,6 +18,10 @@
   },
   "scripts": {
     "build": "rimraf _dist && eleventy",
-    "serve": "rimraf _site && eleventy --serve --incremental"
+    "serve": "rimraf _site && eleventy --serve --incremental",
+    "glyph": "glyphhanger"
+  },
+  "allowScripts": {
+    "puppeteer@25.19.0": true
   }
 }
