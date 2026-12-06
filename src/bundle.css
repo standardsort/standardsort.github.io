@@ -52,6 +52,14 @@ body {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
+        font-size: 0.9em;
+
+        aside {
+            max-width: 33%;
+            * {
+                display: block;
+            }
+        }
     }
 }
 
@@ -128,6 +136,11 @@ header {
 h1, h2, h3, h4, h5, h6 {
     font-style: italic;
     font-weight: 500;
+}
+
+h5 {
+    font-size: 1em;
+    margin: 0;
 }
 
 a {
