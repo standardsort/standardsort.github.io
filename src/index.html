@@ -22,9 +22,16 @@ eleventyImport:
     All opinions here are my own.
 </p>
 
-<h2>Latest Posts</h2>
-Here's some of my recent writing for you to browse. You can always find every
-piece on the <a href="/blog">Blog</a> page.
+<h2>Under Construction</h2>
+<p>
+    Please bear with me as I slowly set up this site and all the rest of my
+    accounts.
+</p>
 
+<h2>Latest Posts</h2>
+<p>
+    Here's some of my recent writing for you to browse. You can always find every
+    piece on the <a href="/blog">Blog</a> page.
+</p>
 {%- assign posts = collections.posts | reverse | slice: 0, 5 %}
 {%- render "post-list.html", posts: posts %}
