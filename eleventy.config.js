@@ -88,8 +88,7 @@ export default function(eleventyConfig) {
         return Temporal.Now.plainDateISO().since(start, { largestUnit: "years" }).years
     })
 
-    eleventyConfig.addFilter("isoDate",
-        date => date.toTemporalInstant().toLocaleString("en-CA", { year: "numeric", month: "numeric", day: "numeric" }))
+    eleventyConfig.addFilter("formatDate", date => date.toLocaleDateString("en"))
     eleventyConfig.addFilter("debugKeys", Object.keys)
 
     eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {

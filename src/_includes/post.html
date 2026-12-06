@@ -6,7 +6,7 @@ layout: article
     <dl>
         <dt>post date</dt>
         <dd>
-            <time datetime="{{ page.date | isoDate }}">{{ page.date | isoDate }}</time>
+            <time datetime="{{ page.date | formatDate }}">{{ page.date | formatDate }}</time>
         </dd>
 
         {%- assign nextPost = collections.posts | getNextCollectionItem: page %}
