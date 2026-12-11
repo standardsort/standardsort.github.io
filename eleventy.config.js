@@ -82,6 +82,7 @@ export default function(eleventyConfig) {
     
     eleventyConfig.addExtension("css", { outputFileExtension: "css", compile: compileCss })
 
+    eleventyConfig.addShortcode("currentTime", () => Date.now())
     eleventyConfig.addShortcode("currentYear", () => Temporal.Now.plainDateISO().year)
     eleventyConfig.addShortcode("yearsWorking", () => {
         const start = Temporal.PlainDate.from("2012-09-01")
