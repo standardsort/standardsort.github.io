@@ -4,20 +4,20 @@ layout: article
 {{ content }}
 <footer>
     <dl>
-        <dt>post date</dt>
+        <dt>Post Date</dt>
         <dd>
             <time datetime="{{ page.date | formatDate }}">{{ page.date | formatDate }}</time>
         </dd>
 
         {%- assign nextPost = collections.posts | getNextCollectionItem: page %}
         {%- if nextPost %}
-        <dt>next post</dt>
+        <dt>Next Post</dt>
         <dd><a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a></dd>
         {%- endif %}
 
         {%- assign previousPost = collections.posts | getPreviousCollectionItem: page %}
         {%- if previousPost %}
-        <dt>previous post</dt>
+        <dt>Previous Post</dt>
         <dd><a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a></dd>
         {%- endif %}
     </dl>
