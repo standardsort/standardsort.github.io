@@ -1,13 +1,13 @@
 ---
-layout: article
+layout: slash
 title: Changelog
+summary: The unabridged history of site updates.
 ---
-
-The unabridged history of site updates.
 
 ## 2026-12-11
 - Added styling for inline code and superscript elements
 - Adjusted link styles and removed italics
+- Added [Slashes](/slashes) section for IndieWeb slash pages
 
 ## 2026-12-05
 - Added socials to site footer
