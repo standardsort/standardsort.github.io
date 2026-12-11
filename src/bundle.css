@@ -157,6 +157,21 @@ a {
     border-radius: 3px;
 }
 
+p {
+    code {
+        padding: 0.1rem 0.2rem;
+        font-size: 0.9rem;
+        background: light-dark(var(--colour-accent-light), var(--colour-accent-dark));
+        border-radius: 3px;
+    }
+
+    sup {
+        vertical-align: top;
+        position: relative;
+        bottom: 3px;
+    }
+}
+
 blockquote {
     margin: 0;
     padding: 1rem;
