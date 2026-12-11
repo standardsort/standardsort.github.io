@@ -7,6 +7,7 @@ The unabridged history of site updates.
 
 ## 2026-12-11
 - Added styling for inline code and superscript elements
+- Adjusted link styles and removed italics
 
 ## 2026-12-05
 - Added socials to site footer
