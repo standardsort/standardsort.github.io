@@ -8,6 +8,7 @@ summary: The unabridged history of site updates.
 - Updated [Slashes](/slashes) to use a table for displaying pages
 - Added [AI](/ai) slash page
 - Added Mastodon attribution and verification meta tags
+- Updated home page with shorter description
 
 ## 2026-12-11
 - Added styling for inline code and superscript elements
