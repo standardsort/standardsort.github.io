@@ -1,9 +1,11 @@
 ---
 layout: slash
 title: Slashes
-summary: This is a list of all my IndieWeb [slash pages](https://slashpages.net/).
+summary: The list of all my IndieWeb [slash pages](https://slashpages.net/).
 ---
-
-{%- for item in collections.slash %}
-- [{{ item.url | remove_last: "/" }}]({{ item.url }}): {% if page.url == item.url %}You're on it.{% else %}{{ item.data.summary }}{% endif %}
+{%- assign items = collections.slash | sort: "url" %}
+|Slash Page|Description|
+|:---------|:----------|
+{%- for item in items %}
+|[{{ item.url | remove_last: "/"}}]({{ item.url }})|{{ item.data.summary }}|
 {%- endfor %}
