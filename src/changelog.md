@@ -7,6 +7,7 @@ summary: The unabridged history of site updates.
 - Fixed tables not having paragraph-like spacing below them
 - Updated [Slashes](/slashes) to use a table for displaying pages
 - Added [AI](/ai) slash page
+- Added Mastodon attribution and verification meta tags
 
 ## 2026-12-11
 - Added styling for inline code and superscript elements
