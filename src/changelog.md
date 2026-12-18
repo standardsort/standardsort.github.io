@@ -9,6 +9,7 @@ summary: The unabridged history of site updates.
 - Added [AI](/ai) slash page
 - Added Mastodon attribution and verification meta tags
 - Updated home page with shorter description
+- Updated post list format to be two rows
 
 ## 2026-12-11
 - Added styling for inline code and superscript elements
